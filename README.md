@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Mohammad Haseeb 👋
 
-<!--
-**Haseeb1235j/Haseeb1235j** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT fresher from Hyderabad (B.Tech, NIT Durgapur, 2026) who enjoys building full-stack web apps. Open to software developer, QA and support roles.
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- **Frontend:** React, Next.js, TypeScript, Three.js
+- **Backend:** Node.js, Express, Prisma
+- **Database:** PostgreSQL
+- **Languages:** JavaScript, TypeScript, Python
+- **Currently learning:** Docker, CI/CD with GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured projects
+- **[Sweety](https://github.com/Haseeb1235j/sweety-glucose-tracker):** blood sugar tracker with email-verified login, built with React, Express and PostgreSQL, with tests.
+- **[MarketPilot AI](https://github.com/Haseeb1235j/marketpilot-ai):** crypto chart dashboard using live Binance market data.
+- **[InterviewPilot AI](https://github.com/Haseeb1235j/interviewpilot-ai):** AI mock-interview coach with a resume parser.
+- **[Digital Space](https://github.com/Haseeb1235j/digital-space):** 3D universe explorer built with React and Three.js.
